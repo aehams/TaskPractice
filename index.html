@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="auth-section" class="centered">
+        <h1>Welcome To My Project (:</h1>
+        <h2>Please  Sign Up</h2>
+        <div class="form-group">
+            <input type="email" id="signup-email" placeholder="Enter your email">
+            <input type="password" id="signup-password" placeholder="Enter your password">
+            <button id="signup-btn" class="btn primary">Sign Up</button>
+        </div>
+    </div>
+    <div id="auth-section" class="centered">
+        <h2>Please Log In</h2>
+        <div class="form-group">
+            <input type="email" id="login-email" placeholder="Enter your email">
+            <input type="password" id="login-password" placeholder="Enter your password">
+            <button id="login-btn" class="btn secondary">Log In</button>
+        </div>
+    </div>
+    <div id="app-content" class="centered" style="display: none;">
+        <h2>Welcome to the App!</h2>
+        <button id="logout-btn" class="btn danger" style="display: none;">Log Out</button>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
